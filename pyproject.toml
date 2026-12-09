@@ -2,17 +2,12 @@
 name = "{package_name}"
 version = "0.1.0"
 description = "Add your description here"
-readme = "docs/README.md"
+readme = "README.md"
 requires-python = ">=3.13"
 dependencies = []
 
 [dependency-groups]
-dev = [
-    "pytest",
-    "ipykernel",
-    "mypy",
-    "ruff",
-]
+dev = ["pytest", "ipykernel", "mypy", "ruff"]
 
 [build-system]
 requires = ["uv_build"]
