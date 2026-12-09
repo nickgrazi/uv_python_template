@@ -18,7 +18,7 @@ line-length = 100
 
 [tool.ruff.lint]
 select = ["ALL"]
-ignore = []
+ignore = ["CPY001"]
 
 [tool.ruff.lint.pydocstyle]
 convention = "google"
